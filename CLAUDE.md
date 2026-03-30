@@ -44,14 +44,17 @@ Notaries (*Fedatarios Públicos*) are explicitly named as entities subject to th
 
 ### Document structure
 
-The law is organized as follows:
+The law is organized into 8 chapters plus transitional provisions (966 lines total):
 
-- **Capítulo I** — Disposiciones Preliminares (Arts. 1–13): Purpose, definitions, and scope.
-- **Capítulo II** — De las Entidades Financieras (Arts. 14–16): Obligations for financial institutions.
-- **Capítulo III** — De las Actividades Vulnerables (Arts. 17–23): Obligations for non-financial entities including notaries, real estate agents, accountants, etc.
-- **Capítulo IV** — Del Ejercicio de Facultades de Comprobación (Arts. 24–27): Audit and enforcement powers.
-- **Capítulo V** — De las Infracciones y Sanciones (Arts. 28–55): Penalties and sanctions.
-- **Transitorios** — Transitional provisions.
+- **Capítulo I** — Disposiciones Preliminares (Arts. 1–4): Purpose, definitions, and scope.
+- **Capítulo II** — De las Autoridades (Arts. 5–12): Powers and faculties of the SAT (Secretaría de Hacienda y Crédito Público).
+- **Capítulo III** — De las Entidades Financieras y de las Actividades Vulnerables (Arts. 13–31): Obligations for financial institutions and non-financial entities subject to the law, including notaries, real estate agents, and accountants.
+- **Capítulo IV** — Del Uso de Efectivo y Metales (Arts. 32–33): Restrictions on cash and precious metal payments.
+- **Capítulo V** — De las Visitas de Verificación (Arts. 34–37): Audit and inspection powers.
+- **Capítulo VI** — De la Reserva y Manejo de Información (Arts. 38–51): Confidentiality and information management rules.
+- **Capítulo VII** — De las Sanciones Administrativas (Arts. 52–61): Administrative penalties and sanctions.
+- **Capítulo VIII** — De los Delitos (Arts. 62–65): Criminal offenses and penalties.
+- **Transitorios** — Transitional provisions (entry into force, regulatory deadlines).
 
 ---
 
@@ -77,7 +80,9 @@ The law is organized as follows:
 ### Branch strategy
 
 - `main` — stable, reviewed content.
-- Feature branches for additions or updates before merging (e.g., `add-lfpiorpi`, `update-reglamento`).
+- Feature branches for additions or updates before merging.
+  - AI-assisted sessions use the pattern `claude/<description>-<suffix>` (e.g., `claude/add-claude-documentation-GteWP`).
+  - Manual branches use descriptive names (e.g., `add-lfpiorpi`, `update-reglamento`).
 
 ---
 
